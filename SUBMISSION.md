@@ -13,7 +13,7 @@ a model/tool graph: a calculator for arithmetic, a small model for easy question
 model for private-knowledge questions, and a large model with an independent verifier for high-risk ones.
 After execution, a confidence check scores the answer; if it is too low, the request automatically escalates to
 a stronger tier, within a bounded number of steps and an optional cost cap. Every request logs path, tokens,
-cost and latency. A budget slider trades cost against accuracy live. On a 40-query benchmark we compare
+cost and latency. A budget slider trades cost against accuracy live. On a 16-query stratified sample: we compare
 NeuroRoute against always-small, always-large and always-full pipelines on accuracy, cost and latency.
 
 **Technologies used**
